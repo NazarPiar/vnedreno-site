@@ -1,0 +1,25 @@
+{
+  "name": "vnedreno-landing",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Сайт внедрения ИИ в работу предприятия — Внедрено (vnedreno.by)",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs",
+    "indexnow": "node scripts/indexnow.mjs",
+    "start": "npm run build && npm run preview"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "scheduler": "0.28.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

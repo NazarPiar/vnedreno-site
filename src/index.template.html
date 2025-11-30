@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>%%TITLE%%</title>
+    <meta name="description" content="%%DESCRIPTION%%" />
+    <meta name="keywords" content="%%KEYWORDS%%" />
+    <meta name="robots" content="%%ROBOTS%%" />
+    <meta name="author" content="Внедрено" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="theme-color" content="#f1efe8" />
+    <link rel="canonical" href="%%CANONICAL%%" />
+
+    <meta name="geo.region" content="%%GEO_REGION%%" />
+    <meta name="geo.placename" content="%%GEO_PLACENAME%%" />
+    <meta name="geo.position" content="%%GEO_POSITION%%" />
+    <meta name="ICBM" content="%%ICBM%%" />
+
+    <meta property="og:type" content="%%OG_TYPE%%" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:site_name" content="Внедрено" />
+    <meta property="og:title" content="%%TITLE%%" />
+    <meta property="og:description" content="%%DESCRIPTION%%" />
+    <meta property="og:url" content="%%CANONICAL%%" />
+    <meta property="og:image" content="%%OG_IMAGE%%" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="%%OG_IMAGE_ALT%%" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="%%TITLE%%" />
+    <meta name="twitter:description" content="%%DESCRIPTION%%" />
+    <meta name="twitter:image" content="%%OG_IMAGE%%" />
+    <meta name="twitter:image:alt" content="%%OG_IMAGE_ALT%%" />
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="alternate" type="application/rss+xml" title="Блог «Внедрено»" href="/rss.xml" />
+
+    <link rel="preload" href="/fonts/unbounded-cyrillic.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/jetbrains-mono-cyrillic-400.woff2" as="font" type="font/woff2" crossorigin />
+
+    <link rel="stylesheet" href="%%CSS%%" />
+
+    <script>
+      (function () {
+        var root = document.documentElement;
+        root.classList.remove('no-js');
+        root.classList.add('js');
+        window.addEventListener('load', function () {
+          setTimeout(function () {
+            if (!window.__reactHydrated) root.classList.add('reveal-fallback');
+          }, 6000);
+        });
+      })();
+    </script>
+    <script type="application/ld+json">%%JSONLD%%</script>
+    %%EXTRA_META%%
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <div style="padding:24px;font-family:system-ui,sans-serif;color:#15181a;background:#f1efe8">
+        Для интерактивных элементов включите JavaScript. Связаться с нами: info@vnedreno.by.
+      </div>
+    </noscript>
+    <script src="%%JS%%" defer></script>
+    %%ANALYTICS%%
+  </body>
+</html>
