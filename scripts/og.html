@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face {
+    font-family: 'Manrope';
+    src: url('../public/fonts/manrope-cyrillic.woff2') format('woff2');
+    font-weight: 400 800;
+    font-display: block;
+  }
+  @font-face {
+    font-family: 'Unbounded';
+    src: url('../public/fonts/unbounded-cyrillic.woff2') format('woff2');
+    font-weight: 400 800;
+    font-display: block;
+  }
+  @font-face {
+    font-family: 'JetBrains Mono';
+    src: url('../public/fonts/jetbrains-mono-cyrillic-500.woff2') format('woff2');
+    font-weight: 500;
+    font-display: block;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+
+  body {
+    background: #f1efe8;
+    color: #15181a;
+    font-family: 'Manrope', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .og {
+    position: relative;
+    width: 1200px;
+    height: 630px;
+    padding: 40px 54px 22px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+
+  .og::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(21, 24, 26, 0.055) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(21, 24, 26, 0.055) 1px, transparent 1px);
+    background-size: 44px 44px;
+    -webkit-mask-image: linear-gradient(180deg, rgba(0,0,0,0.85), rgba(0,0,0,0.2) 70%, transparent);
+            mask-image: linear-gradient(180deg, rgba(0,0,0,0.85), rgba(0,0,0,0.2) 70%, transparent);
+    pointer-events: none;
+  }
+
+  header {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding-bottom: 22px;
+    border-bottom: 1px solid rgba(21, 24, 26, 0.16);
+  }
+
+  .logo { display: flex; align-items: center; gap: 13px; }
+
+  .mark {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 46px;
+    height: 46px;
+    background: #15181a;
+    color: #f1efe8;
+    border-radius: 2px;
+    font-family: 'Unbounded', sans-serif;
+    font-weight: 800;
+    font-size: 23px;
+  }
+  .mark i {
+    position: absolute;
+    top: 6px;
+    right: 6px;
+    width: 9px;
+    height: 9px;
+    background: #c8451d;
+  }
+
+  .logo-text { display: flex; flex-direction: column; gap: 3px; }
+  .logo-text b {
+    font-family: 'Unbounded', sans-serif;
+    font-size: 25px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1;
+  }
+  .logo-text b span { color: #c8451d; }
+  .logo-text small {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: #6f766f;
+  }
+
+  .head-meta {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #6f766f;
+    text-align: right;
+    line-height: 1.9;
+  }
+  .head-meta b { color: #c8451d; font-weight: 500; }
+
+  main {
+    position: relative;
+    flex: 1;
+    min-height: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 430px;
+    gap: 36px;
+    align-items: center;
+    padding: 24px 0 14px;
+  }
+
+  .eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10.5px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: #5b635d;
+  }
+  .eyebrow i { width: 8px; height: 8px; background: #c8451d; flex: none; }
+  .eyebrow em { width: 44px; height: 1px; background: rgba(21,24,26,0.28); }
+
+  h1 {
+    font-size: 62px;
+    font-weight: 800;
+    line-height: 0.99;
+    letter-spacing: -0.045em;
+  }
+  h1 span {
+    color: #c8451d;
+    border-bottom: 5px solid rgba(200, 69, 29, 0.55);
+    padding-bottom: 2px;
+  }
+
+  .sub {
+    max-width: 560px;
+    margin-top: 16px;
+    font-size: 19px;
+    line-height: 1.42;
+    color: #5b635d;
+  }
+
+  .chips {
+    display: flex;
+    gap: 8px;
+    margin-top: 20px;
+  }
+  .chips span {
+    padding: 7px 11px;
+    border: 1px solid rgba(21, 24, 26, 0.2);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9.5px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #3f4642;
+    background: rgba(251, 250, 245, 0.7);
+  }
+
+  .stats {
+    display: flex;
+    gap: 34px;
+    margin-top: 20px;
+    padding-top: 14px;
+    border-top: 1px solid rgba(21, 24, 26, 0.14);
+  }
+  .stats div { display: flex; flex-direction: column; gap: 4px; }
+  .stats b {
+    font-family: 'Unbounded', sans-serif;
+    font-size: 21px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1;
+  }
+  .stats span {
+    font-size: 11px;
+    color: #6f766f;
+  }
+
+  .panel {
+    position: relative;
+    border: 1px solid rgba(21, 24, 26, 0.3);
+    background: #fbfaf5;
+    box-shadow: 14px 16px 0 -1px rgba(21, 24, 26, 0.06), 0 26px 50px -30px rgba(21, 24, 26, 0.55);
+  }
+
+  .panel-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 38px;
+    padding: 0 13px;
+    border-bottom: 1px solid rgba(21, 24, 26, 0.14);
+    background: #fbfaf5;
+  }
+  .panel-bar b { font-size: 11.5px; font-weight: 700; }
+  .panel-bar span {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 8px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #6f766f;
+  }
+
+  .panel-head {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 13px 9px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 8px;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    color: #6f766f;
+    background: #e9ece4;
+  }
+  .panel-head i { font-style: normal; color: #c8451d; }
+
+  .zones {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1px;
+    background: rgba(21, 24, 26, 0.28);
+    border-top: 1px solid rgba(21, 24, 26, 0.28);
+    border-bottom: 1px solid rgba(21, 24, 26, 0.28);
+  }
+  .zone {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-height: 74px;
+    padding: 10px 11px;
+    background: #fbfaf5;
+  }
+  .zone.start {
+    background: #f6e7e0;
+  }
+  .zone.start::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: #c8451d;
+  }
+  .zone small {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 7px;
+    letter-spacing: 0.1em;
+    color: #8a8f89;
+  }
+  .zone b { font-size: 12.5px; font-weight: 700; letter-spacing: -0.01em; }
+  .zone em {
+    font-family: 'JetBrains Mono', monospace;
+    font-style: normal;
+    font-size: 7px;
+    line-height: 1.5;
+    color: #6f766f;
+  }
+
+  .panel-foot {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 13px 12px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 8px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #6f766f;
+  }
+  .panel-foot b { color: #15181a; font-weight: 500; }
+
+  footer {
+    position: relative;
+    flex: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 16px;
+    border-top: 1px solid rgba(21, 24, 26, 0.16);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #6f766f;
+  }
+  footer b { color: #15181a; font-weight: 500; }
+</style>
+</head>
+<body>
+  <div class="og">
+    <header>
+      <div class="logo">
+        <span class="mark">В<i></i></span>
+        <span class="logo-text">
+          <b>Внедрено<span>.</span></b>
+          <small>ИИ для предприятий</small>
+        </span>
+      </div>
+      <div class="head-meta">
+        <b>Брест</b> · Беларусь<br>
+        on-prem · NDA
+      </div>
+    </header>
+
+    <main>
+      <div class="copy">
+        <p class="eyebrow"><i></i><em></em>Внедрение ИИ в работу предприятия</p>
+        <h1>ИИ, который<br>работает на<br><span>предприятии</span></h1>
+        <p class="sub">Учёт, документы, производство, продажи — на ваших данных и в вашем контуре.</p>
+        <div class="chips">
+          <span>Пилот 3–4 недели</span>
+          <span>NDA</span>
+          <span>Выезд по Беларуси</span>
+        </div>
+        <div class="stats">
+          <div><b>3–4</b><span>недели до пилота</span></div>
+          <div><b>on-prem</b><span>данные в контуре</span></div>
+          <div><b>6</b><span>зон внедрения</span></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-bar"><b>Внедрено.Карта</b><span>demo · on-prem</span></div>
+        <div class="panel-head"><span>Карта процессов</span><i>ИИ-слой</i></div>
+        <div class="zones">
+          <div class="zone start"><small>01</small><b>Учёт и 1С</b><em>заявки · документы · отчёты</em></div>
+          <div class="zone start"><small>02</small><b>Документы</b><em>нормоконтроль · архив</em></div>
+          <div class="zone"><small>03</small><b>Производство</b><em>нормы · план · качество</em></div>
+          <div class="zone start"><small>04</small><b>Продажи</b><em>КП · прайсы · обращения</em></div>
+          <div class="zone"><small>05</small><b>Знания</b><em>регламенты · проекты</em></div>
+          <div class="zone"><small>06</small><b>Клиенты</b><em>сайт · бот · портал</em></div>
+        </div>
+        <div class="panel-foot"><span><b>6</b> зон</span><span>один метод</span></div>
+      </div>
+    </main>
+
+    <footer>
+      <span><b>vnedreno.by</b></span>
+      <span>Внедрено · инженерная команда</span>
+    </footer>
+  </div>
+</body>
+</html>
