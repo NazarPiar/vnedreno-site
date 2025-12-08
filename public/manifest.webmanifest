@@ -1,0 +1,25 @@
+{
+  "name": "Внедрено — внедрение ИИ в работу предприятия",
+  "short_name": "Внедрено",
+  "description": "Внедряем ИИ в процессы предприятия: учёт и 1С, документы, производство, продажи. Пилот за 3–4 недели, данные в контуре. Брест и вся Беларусь.",
+  "lang": "ru",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f1efe8",
+  "theme_color": "#f1efe8",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
