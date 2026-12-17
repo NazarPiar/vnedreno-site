@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Блог «Внедрено» — внедрение ИИ на предприятии</title>
+    <link>https://vnedreno.by/blog/</link>
+    <description>Внедрение ИИ в работу предприятия: 1С и учёт, нормоконтроль по ЕСКД, трудоёмкость, архив, КП, логистика, компьютерное зрение. 70 сценариев в 7 категориях. Выбираем один сценарий для пилота; сроки и контур согласуем после аудита. Брест, Минск, Гомель, Витебск, Гродно, Могилёв.</description>
+    <language>ru</language>
+    <lastBuildDate>Wed, 16 Dec 2026 22:56:09 GMT</lastBuildDate>
+      <item>
+    <title>Автоматизация документооборота в Бресте: что проверяют на пилоте</title>
+    <link>https://vnedreno.by/blog/avtomatizaciya-dokumentooborota-brest/</link>
+    <guid isPermaLink="true">https://vnedreno.by/blog/avtomatizaciya-dokumentooborota-brest/</guid>
+    <pubDate>Thu, 17 Dec 2026 11:00:00 GMT</pubDate>
+    <description>Автоматизация документооборота на предприятии в Бресте: заявки из почты, архив сканов, нормы ЕСКД. Что закрывает пилот и как мерить эффект.</description>
+  </item>
+<item>
+    <title>ИИ в Бресте: с какой задачи начать и как посчитать эффект</title>
+    <link>https://vnedreno.by/blog/ii-v-breste-pervaya-zadacha/</link>
+    <guid isPermaLink="true">https://vnedreno.by/blog/ii-v-breste-pervaya-zadacha/</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 GMT</pubDate>
+    <description>Как предприятию в Бресте выбрать первую задачу для ИИ: критерии, часовой аудит процесса, пилот на 3–4 недели и расчёт эффекта в часах и деньгах.</description>
+  </item>
+<item>
+    <title>Локальные модели для PDF: Qwen4, DeepSeek и Amazon Ergo</title>
+    <link>https://vnedreno.by/blog/lokalnye-modeli-dlya-pdf/</link>
+    <guid isPermaLink="true">https://vnedreno.by/blog/lokalnye-modeli-dlya-pdf/</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 GMT</pubDate>
+    <description>Декабрьские релизы 2026 года: какие модели принимают изображения, где нужен OCR и как сравнить качество на русскоязычных документах.</description>
+  </item>
+  <item>
+    <title>Hermes Agent и OpenClaw: что доверить локальному агенту при разборе заявок</title>
+    <link>https://vnedreno.by/blog/hermes-openclaw-agent-dlya-zayavok/</link>
+    <guid isPermaLink="true">https://vnedreno.by/blog/hermes-openclaw-agent-dlya-zayavok/</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 GMT</pubDate>
+    <description>Декабрьские обновления Hermes и OpenClaw: где выполняются действия, как проверять исправленную заявку и зачем оставлять подтверждение за человеком.</description>
+  </item>
+  <item>
+    <title>Как подготовить PDF-чертёж к автоматическому нормоконтролю</title>
+    <link>https://vnedreno.by/blog/pdf-dlya-normokontrolya/</link>
+    <guid isPermaLink="true">https://vnedreno.by/blog/pdf-dlya-normokontrolya/</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 GMT</pubDate>
+    <description>Проверьте текстовый слой, обозначения, номера позиций и комплектность PDF перед автоматическим нормоконтролем.</description>
+  </item>
+  <item>
+    <title>Как принять пилот нормоконтроля: два отчёта на одном комплекте</title>
+    <link>https://vnedreno.by/blog/priemka-pilota-normokontrolya/</link>
+    <guid isPermaLink="true">https://vnedreno.by/blog/priemka-pilota-normokontrolya/</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 GMT</pubDate>
+    <description>Пример приёмки нормоконтроля: 20 известных замечаний, сравнение двух настроек, ложные срабатывания и критичные пропуски.</description>
+  </item>
+  <item>
+    <title>Как выбрать ревизию чертежа для конкретной партии</title>
+    <link>https://vnedreno.by/blog/revizii-chertezhej-dlya-ceha/</link>
+    <guid isPermaLink="true">https://vnedreno.by/blog/revizii-chertezhej-dlya-ceha/</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 GMT</pubDate>
+    <description>Почему самый свежий PDF может не подходить. Три редакции одной детали, проверка применимости и сверка комплекта перед выдачей в цех.</description>
+  </item>
+  <item>
+    <title>Как перенести заявку из письма и PDF в 1С, если данные расходятся</title>
+    <link>https://vnedreno.by/blog/zakaz-v-1c-iz-pisma-i-pdf/</link>
+    <guid isPermaLink="true">https://vnedreno.by/blog/zakaz-v-1c-iz-pisma-i-pdf/</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 GMT</pubDate>
+    <description>В письме просят 12 коробок, в PDF указано 120 штук. Проверяем упаковку, сопоставляем артикул и готовим черновик заказа для 1С.</description>
+  </item>
+  <item>
+    <title>Как не создать второй заказ в 1С, если первый запрос завис</title>
+    <link>https://vnedreno.by/blog/zakaz-v-1c-bez-dubley/</link>
+    <guid isPermaLink="true">https://vnedreno.by/blog/zakaz-v-1c-bez-dubley/</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 GMT</pubDate>
+    <description>Что делать, если 1С записала заказ, но сайт не получил ответ. Постоянный ключ операции, транзакция и четыре проверки на стенде.</description>
+  </item>
+  <item>
+    <title>Как подготовить прайс Excel для коммерческого предложения в Word</title>
+    <link>https://vnedreno.by/blog/katalog-dlya-kp-v-word/</link>
+    <guid isPermaLink="true">https://vnedreno.by/blog/katalog-dlya-kp-v-word/</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 GMT</pubDate>
+    <description>Какие поля вынести в каталог и как проверить черновик КП: единицы продажи, упаковки, цена, срок и артикулы с нулями.</description>
+  </item>
+  <item>
+    <title>Как рассчитать трудоёмкость партии по операциям: пример на 20 деталях</title>
+    <link>https://vnedreno.by/blog/trudoemkost-partii-po-operaciyam/</link>
+    <guid isPermaLink="true">https://vnedreno.by/blog/trudoemkost-partii-po-operaciyam/</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 GMT</pubDate>
+    <description>Формула в нормо-часах с повторяющимися операциями и наладкой. Почему две партии по 10 деталей могут требовать больше труда, чем одна на 20.</description>
+  </item>
+  <item>
+    <title>Как измерить эффект автоматизации: расчёт на 40 заявках</title>
+    <link>https://vnedreno.by/blog/kak-izmerit-effekt-avtomatizacii/</link>
+    <guid isPermaLink="true">https://vnedreno.by/blog/kak-izmerit-effekt-avtomatizacii/</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 GMT</pubDate>
+    <description>Считаем время на принятую заявку с исправлениями и исключениями. Учебный расчёт на 40 заявках и критерий, когда не расширять пилот.</description>
+  </item>
+  <item>
+    <title>Сколько стоит внедрение ИИ на предприятии и из чего складывается бюджет</title>
+    <link>https://vnedreno.by/blog/skolko-stoit-vnedrenie-ii/</link>
+    <guid isPermaLink="true">https://vnedreno.by/blog/skolko-stoit-vnedrenie-ii/</guid>
+    <pubDate>Wed, 02 Dec 2026 06:00:00 GMT</pubDate>
+    <description>Из чего складывается стоимость внедрения ИИ: аудит, пилот, интеграция, поддержка. Что влияет на бюджет, как считать окупаемость и не переплатить за пилот.</description>
+  </item>
+  <item>
+    <title>Как внедрить ИИ на производстве: пример плана на 12 недель</title>
+    <link>https://vnedreno.by/blog/kak-vnedrit-ii-na-proizvodstve/</link>
+    <guid isPermaLink="true">https://vnedreno.by/blog/kak-vnedrit-ii-na-proizvodstve/</guid>
+    <pubDate>Tue, 01 Dec 2026 06:00:00 GMT</pubDate>
+    <description>Пример плана внедрения ИИ на производстве: аудит, пилот, решение об интеграции и обучение. Какие метрики фиксировать на этапах.</description>
+  </item>
+  <item>
+    <title>ИИ в конструкторском бюро: нормоконтроль, архив и спецификации</title>
+    <link>https://vnedreno.by/blog/ii-dlya-konstruktorskogo-byuro/</link>
+    <guid isPermaLink="true">https://vnedreno.by/blog/ii-dlya-konstruktorskogo-byuro/</guid>
+    <pubDate>Mon, 30 Nov 2026 06:00:00 GMT</pubDate>
+    <description>Что проверять в текстовых PDF, как найти нужный чертёж в каталоге и когда инженеру нужно сверить спецификацию или выбрать ревизию вручную.</description>
+  </item>
+  <item>
+    <title>Автоматизация отдела продаж с ИИ: заявки, КП и CRM</title>
+    <link>https://vnedreno.by/blog/avtomatizaciya-otdela-prodazh-ii/</link>
+    <guid isPermaLink="true">https://vnedreno.by/blog/avtomatizaciya-otdela-prodazh-ii/</guid>
+    <pubDate>Sun, 29 Nov 2026 06:00:00 GMT</pubDate>
+    <description>Как начать с черновика КП в Word и отдельно проверить разбор входящих заявок, интеграцию с 1С или CRM и эффект для отдела продаж.</description>
+  </item>
+  <item>
+    <title>Электронный архив чертежей: как оцифровать и найти нужное</title>
+    <link>https://vnedreno.by/blog/elektronnyj-arhiv-chertezhej/</link>
+    <guid isPermaLink="true">https://vnedreno.by/blog/elektronnyj-arhiv-chertezhej/</guid>
+    <pubDate>Sat, 28 Nov 2026 06:00:00 GMT</pubDate>
+    <description>Как начать с каталога чертежей и поиска по обозначению, проверить статус ревизии и понять, когда нужны отдельное распознавание сканов и настройка прав.</description>
+  </item>
+  <item>
+    <title>ИИ в 1С: пять сценариев и способы проверить результат</title>
+    <link>https://vnedreno.by/blog/ii-v-1c-scenarii/</link>
+    <guid isPermaLink="true">https://vnedreno.by/blog/ii-v-1c-scenarii/</guid>
+    <pubDate>Thu, 26 Nov 2026 06:00:00 GMT</pubDate>
+    <description>Пять сценариев ИИ для 1С: заявки из писем, подсказки по номенклатуре и черновики документов. Что проверить на тестовой базе перед подключением.</description>
+  </item>
+  <item>
+    <title>Как ИИ проверяет чертежи по ЕСКД: что реально автоматизируется, а что нет</title>
+    <link>https://vnedreno.by/blog/normokontrol-eskd-ii/</link>
+    <guid isPermaLink="true">https://vnedreno.by/blog/normokontrol-eskd-ii/</guid>
+    <pubDate>Tue, 24 Nov 2026 06:00:00 GMT</pubDate>
+    <description>Какие проверки чертежей можно формализовать, где ошибается распознавание и как измерить время, подтверждённые замечания и пропуски на пилоте.</description>
+  </item>
+  <item>
+    <title>Пилот ИИ на заводе: пример плана на четыре недели</title>
+    <link>https://vnedreno.by/blog/vnedrenie-ii-na-zavode/</link>
+    <guid isPermaLink="true">https://vnedreno.by/blog/vnedrenie-ii-na-zavode/</guid>
+    <pubDate>Fri, 20 Nov 2026 06:00:00 GMT</pubDate>
+    <description>Пример графика пилота ИИ на заводе: выбор сценария, подготовка данных, проверка прототипа и решение о внедрении.</description>
+  </item>
+  <item>
+    <title>ИИ для малого бизнеса в Бресте: 7 сценариев для проверки</title>
+    <link>https://vnedreno.by/blog/ii-dlya-malogo-biznesa-brest/</link>
+    <guid isPermaLink="true">https://vnedreno.by/blog/ii-dlya-malogo-biznesa-brest/</guid>
+    <pubDate>Wed, 18 Nov 2026 06:00:00 GMT</pubDate>
+    <description>Семь сценариев ИИ для малого бизнеса в Бресте: КП, Telegram-боты, сайт, документы, поддержка, контент и аналитика. Что внедрить первым.</description>
+  </item>
+  </channel>
+</rss>
